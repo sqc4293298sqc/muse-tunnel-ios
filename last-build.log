@@ -1,0 +1,258 @@
+run: 3
+=== errors ===
+238:clang: error: linker command failed with exit code 1 (use -v to see invocation)
+=== tail ===
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild -project MuseTunnel.xcodeproj -scheme MuseTunnel -configuration Release -sdk iphoneos -destination generic/platform=iOS -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_REQUIRED = NO
+    SDKROOT = iphoneos18.5
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'MuseTunnel' in project 'MuseTunnel'
+        ➜ Explicit dependency on target 'MuseTunnelExtension' in project 'MuseTunnel'
+    Target 'MuseTunnelExtension' in project 'MuseTunnel' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 5a14f12d4d45a7387bc2b347244295a3
+Build description path: /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/XCBuildData/5a14f12d4d45a7387bc2b347244295a3.xcbuilddata
+CreateBuildDirectory /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnel.xcodeproj
+    builtin-create-build-directory /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products
+
+CreateBuildDirectory /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnel.xcodeproj
+    builtin-create-build-directory /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnel.xcodeproj
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -o /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel-6a2ffaa5f978650a1e88c0ff3f574a67-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnel.xcodeproj
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel-6a2ffaa5f978650a1e88c0ff3f574a67-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnel.xcodeproj
+    builtin-create-build-directory /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnel.xcodeproj
+    builtin-create-build-directory /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+ProcessXCFramework /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/Frameworks/Libbox.xcframework /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/Libbox.framework ios
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnel.xcodeproj
+    builtin-process-xcframework --xcframework /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/Frameworks/Libbox.xcframework --platform ios --target-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel_const_extract_protocols.json (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel.SwiftFileList (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel.SwiftConstValuesFileList (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel.LinkFileList (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel-OutputFileMap.json (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel.hmap (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel.hmap
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel.DependencyStaticMetadataFileList (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel.DependencyMetadataFileList (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-project-headers.hmap (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-own-target-headers.hmap (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-generated-files.hmap (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-all-target-headers.hmap (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-all-non-framework-target-headers.hmap (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-all-non-framework-target-headers.hmap
+
+MkDir /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnel.app/PlugIns (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    /bin/mkdir -p /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnel.app/PlugIns
+
+MkDir /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnel.app (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    /bin/mkdir -p /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnel.app
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension_const_extract_protocols.json (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.SwiftFileList (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.SwiftConstValuesFileList (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.LinkFileList (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension-OutputFileMap.json (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension.hmap (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension.hmap
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension.DependencyStaticMetadataFileList (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension.DependencyMetadataFileList (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-project-headers.hmap (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-own-target-headers.hmap (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-generated-files.hmap (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-all-target-headers.hmap (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-all-non-framework-target-headers.hmap (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    write-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-all-non-framework-target-headers.hmap
+
+MkDir /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnelExtension.appex (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    /bin/mkdir -p /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnelExtension.appex
+
+ProcessInfoPlistFile /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnelExtension.appex/Info.plist /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnelExtension/Info.plist (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    builtin-infoPlistUtility /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnelExtension/Info.plist -producttype com.apple.product-type.app-extension -expandbuildsettings -format binary -platform iphoneos -requiredArchitecture arm64 -o /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnelExtension.appex/Info.plist
+
+SwiftDriver MuseTunnelExtension normal arm64 com.apple.xcode.tools.swift.compiler (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name MuseTunnelExtension -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios15.0 -g -module-cache-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -swift-version 5 -I /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos -F /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos -F Frameworks -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-generated-files.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-own-target-headers.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-project-headers.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension-Swift.h -working-directory /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios -no-emit-module-separately-wmo
+
+SwiftCompile normal arm64 Compiling\ PacketTunnelProvider.swift,\ RunBlocking.swift,\ TunnelPlatformInterface.swift /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnelExtension/PacketTunnelProvider.swift /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnelExtension/RunBlocking.swift /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnelExtension/TunnelPlatformInterface.swift (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+
+CompileSwift normal arm64 (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    
+
+SwiftDriver\ Compilation MuseTunnelExtension normal arm64 com.apple.xcode.tools.swift.compiler (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name MuseTunnelExtension -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios15.0 -g -module-cache-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -swift-version 5 -I /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos -F /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos -F Frameworks -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-generated-files.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-own-target-headers.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-project-headers.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension-Swift.h -working-directory /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios -no-emit-module-separately-wmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling PacketTunnelProvider.swift, RunBlocking.swift, TunnelPlatformInterface.swift (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+
+SwiftDriver\ Compilation\ Requirements MuseTunnelExtension normal arm64 com.apple.xcode.tools.swift.compiler (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name MuseTunnelExtension -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios15.0 -g -module-cache-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -swift-version 5 -I /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos -F /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos -F Frameworks -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-generated-files.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-own-target-headers.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/MuseTunnelExtension-project-headers.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension-Swift.h -working-directory /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/DerivedSources/MuseTunnelExtension-Swift.h /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension-Swift.h (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension-Swift.h -o /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/DerivedSources/MuseTunnelExtension-Swift.h
+
+Copy /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnelExtension.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.swiftmodule (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.swiftmodule /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnelExtension.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnelExtension.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.swiftdoc (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.swiftdoc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnelExtension.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnelExtension.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.abi.json (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.abi.json /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnelExtension.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnelExtension.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.swiftsourceinfo (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.swiftsourceinfo /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnelExtension.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnelExtension.appex/MuseTunnelExtension normal (in target 'MuseTunnelExtension' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios15.0 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -Os -L/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos -F/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos -FFrameworks -filelist /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.LinkFileList -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/../../Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension_dependency_info.dat -e _NSExtensionMain -fapplication-extension -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnelExtension.build/Objects-normal/arm64/MuseTunnelExtension.swiftmodule -ObjC -framework Libbox -o /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/MuseTunnelExtension.appex/MuseTunnelExtension
+Undefined symbols for architecture arm64:
+  "_res_9_nclose", referenced from:
+      _runtime.text in Libbox[arm64][2](go.o)
+  "_res_9_ninit", referenced from:
+      _runtime.text in Libbox[arm64][2](go.o)
+      __cgo_39fbe4be9012_Cfunc_res_ninit in Libbox[arm64][30](000027.o)
+  "_res_9_nsearch", referenced from:
+      _runtime.text in Libbox[arm64][2](go.o)
+ld: symbol(s) not found for architecture arm64
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+
+SwiftDriver MuseTunnel normal arm64 com.apple.xcode.tools.swift.compiler (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name MuseTunnel -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios15.0 -g -module-cache-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos -F /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-generated-files.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-own-target-headers.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-project-headers.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel-Swift.h -working-directory /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios -no-emit-module-separately-wmo
+
+SwiftCompile normal arm64 Compiling\ ContentView.swift,\ MuseTunnelApp.swift,\ ProxyConfig.swift,\ TunnelManager.swift /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnel/ContentView.swift /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnel/MuseTunnelApp.swift /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnel/ProxyConfig.swift /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/MuseTunnel/TunnelManager.swift (in target 'MuseTunnel' from project 'MuseTunnel')
+CompileSwift normal arm64 (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    
+
+SwiftDriver\ Compilation MuseTunnel normal arm64 com.apple.xcode.tools.swift.compiler (in target 'MuseTunnel' from project 'MuseTunnel')
+    cd /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name MuseTunnel -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios15.0 -g -module-cache-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos -F /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-generated-files.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-own-target-headers.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/MuseTunnel-project-headers.hmap -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios/build/Build/Intermediates.noindex/MuseTunnel.build/Release-iphoneos/MuseTunnel.build/Objects-normal/arm64/MuseTunnel-Swift.h -working-directory /Users/runner/work/muse-tunnel-ios/muse-tunnel-ios -no-emit-module-separately-wmo
+
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'MuseTunnel' from project 'MuseTunnel')
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'MuseTunnelExtension' from project 'MuseTunnel')
