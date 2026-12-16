@@ -75,3 +75,4 @@ targets:
         DEVELOPMENT_TEAM: ""
         OTHER_LDFLAGS:
           - "-ObjC"
+          - "-lresolv"
