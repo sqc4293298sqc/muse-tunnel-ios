@@ -177,7 +177,7 @@ final class TunnelPlatformInterface: NSObject, LibboxPlatformInterfaceProtocol {
         _ = semaphore.wait(timeout: .now() + 2)
     }
 
-    private func notifyDefaultInterface(_ listener: LibboxInterfaceUpdateListenerProtocol, _ path: NWPath) {
+    private func notifyDefaultInterface(_ listener: LibboxInterfaceUpdateListenerProtocol, _ path: Network.NWPath) {
         if path.status == .unsatisfied {
             listener.updateDefaultInterface("", interfaceIndex: -1, isExpensive: false, isConstrained: false)
             return
