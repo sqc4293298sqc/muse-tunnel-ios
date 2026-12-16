@@ -1,0 +1,8 @@
+Frameworks/Libbox.xcframework/
+build/
+build.log
+DerivedData/
+Payload/
+*.ipa
+.DS_Store
+xcuserdata/

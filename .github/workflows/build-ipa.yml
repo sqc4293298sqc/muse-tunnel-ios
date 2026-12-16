@@ -1,0 +1,96 @@
+name: Build unsigned IPA
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.23.6"
+
+      - name: Build Libbox.xcframework (sing-box v1.12.0)
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --branch v1.12.0 https://github.com/SagerNet/sing-box.git /tmp/sing-box
+          cd /tmp/sing-box
+          go install github.com/sagernet/gomobile/cmd/gomobile@v0.1.7
+          go install github.com/sagernet/gomobile/cmd/gobind@v0.1.7
+          export PATH="$(go env GOPATH)/bin:$PATH"
+          gomobile init
+          go run ./cmd/internal/build_libbox -target apple -platform ios
+          ls -la Libbox.xcframework
+          mkdir -p "$GITHUB_WORKSPACE/Frameworks"
+          rm -rf "$GITHUB_WORKSPACE/Frameworks/Libbox.xcframework"
+          cp -R Libbox.xcframework "$GITHUB_WORKSPACE/Frameworks/"
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Build app (unsigned)
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project MuseTunnel.xcodeproj \
+            -scheme MuseTunnel \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            build | tee build.log
+
+      - name: Package IPA
+        run: |
+          set -euo pipefail
+          APP_PATH=build/Build/Products/Release-iphoneos/MuseTunnel.app
+          APPEX_PATH="$APP_PATH/PlugIns/MuseTunnelExtension.appex"
+          test -d "$APP_PATH"
+          test -d "$APPEX_PATH"
+          codesign --force --sign - --timestamp=none --entitlements MuseTunnelExtension/MuseTunnelExtension.entitlements "$APPEX_PATH"
+          codesign --force --sign - --timestamp=none --entitlements MuseTunnel/MuseTunnel.entitlements "$APP_PATH"
+          codesign -d --entitlements :- "$APP_PATH" || true
+          codesign -d --entitlements :- "$APPEX_PATH" || true
+          rm -rf Payload
+          mkdir Payload
+          cp -R "$APP_PATH" Payload/
+          zip -qry MuseTunnel-unsigned.ipa Payload
+          ls -la MuseTunnel-unsigned.ipa
+
+      - name: Upload workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MuseTunnel-unsigned-ipa
+          path: MuseTunnel-unsigned.ipa
+
+      - name: Publish release
+        if: success()
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: MuseTunnel iOS unsigned build ${{ github.run_number }}
+          body: |
+            未签名/临时签名 IPA（ad-hoc 签名），内含通过 sing-box Libbox 建立的 SOCKS5 隧道扩展。
+
+            安装：需要 TrollStore（可写入 Network Extension entitlement）或带 NetworkExtension 权限的付费开发者证书重签。
+          files: MuseTunnel-unsigned.ipa
+          make_latest: true
